@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -140,11 +140,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.3,
+        "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.3,
+        "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -153,9 +153,9 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.6,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -528,9 +528,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "fab/",
-      "specctra_dsn": "bubble_watch.dsn",
-      "step": "bubble_watch.step",
+      "plot": "",
+      "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -594,6 +594,18 @@
         },
         {
           "group_by": true,
+          "label": "Exclude from Simulation",
+          "name": "${EXCLUDE_FROM_SIM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Position Files",
+          "name": "${EXCLUDE_FROM_POS_FILES}",
+          "show": true
+        },
+        {
+          "group_by": true,
           "label": "Footprint",
           "name": "Footprint",
           "show": true
@@ -650,15 +662,15 @@
       {
         "filename": "bubble_watch.kicad_sch",
         "name": "bubble_watch",
-        "uuid": "632b9d34-05e4-4ce6-b430-573b25e64b00"
+        "uuid": "cd130929-c9b6-4a87-b651-c1d795800920"
       }
     ],
-    "used_designators": "#PWR1-17,BT1,C1-2,DS1-2,J1,R1-16,SW1-5,TP1-16,U1-6,Y1",
+    "used_designators": "#PWR1-23,BT1,C1-10,D1-2,DS1-2,Q1-5,R1-21,SW1-6,TP1-13,U1-6,Y1",
     "variants": []
   },
   "sheets": [
     [
-      "632b9d34-05e4-4ce6-b430-573b25e64b00",
+      "cd130929-c9b6-4a87-b651-c1d795800920",
       "bubble_watch"
     ]
   ],
